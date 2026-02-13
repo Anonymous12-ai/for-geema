@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hey Geema ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ffb199);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        text-align: center;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 25px;
+        max-width: 420px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        font-size: 26px;
+        margin-bottom: 10px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.5;
+        opacity: 0;
+        animation: fadeIn 2s ease-in-out forwards;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 30px;
+        background-color: white;
+        color: #ff758c;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(15px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 15px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6b4a7e66c8.mp3?filename=romantic-background-110397.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <img src="us.jpg" alt="Us">
+
+    <h1>Hey Geema ❤️</h1>
+
+    <p style="animation-delay: 1s; animation-fill-mode: forwards;">
+        I made this because sometimes words are easier when they’re written…
+    </p>
+
+    <button onclick="reveal()">Tap this 🥺</button>
+
+    <div id="message" class="hidden">
+        <p>
+            I know you’re scared of falling in love.
+        </p>
+        <p>
+            And I’m not here to rush you.
+        </p>
+        <p>
+            I just want you to feel safe with me.
+        </p>
+        <p>
+            No pressure. No expectations.
+        </p>
+        <p>
+            Just us… figuring it out slowly.
+        </p>
+        <p style="margin-top:15px;">
+            And if one day you choose me…  
+            I promise I’ll handle your heart gently. ❤️
+        </p>
+    </div>
+</div>
+
+<script>
+function reveal() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
